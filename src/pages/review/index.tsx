@@ -45,8 +45,8 @@ export default function ReviewPage() {
               literal del diff no se loguea.
             </p>
             <p className="mt-2 text-xs text-white/50">
-              El diff completo se envía al proveedor de IA únicamente para generar el review y no se conserva
-              en este servicio más allá de la respuesta.
+              El diff completo se envía al proveedor de IA únicamente para generar el review y no se
+              conserva en este servicio más allá de la respuesta.
             </p>
           </aside>
           <details className="mx-auto mt-6 max-w-2xl text-center">

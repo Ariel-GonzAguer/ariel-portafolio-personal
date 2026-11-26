@@ -64,13 +64,13 @@ export interface RepoOpenSource {
 
 #### `proyectosIA` (5 experiencias con IA)
 
-| ID                   | Nombre                        | Tipo                | Tecnologías                                               | Enlace                                               |
-| -------------------- | ----------------------------- | ------------------- | --------------------------------------------------------- | ---------------------------------------------------- |
-| `monthly-cat-friend` | Monthly Cat Friend            | Producto con IA     | OpenAI SDK, Waku, Firebase, PWA                           | (privado)                                            |
-| `mandarino`          | Mandarino                     | Chatbot LLM         | OpenAI API, Netlify Functions, React                      | https://gatorojolab.com                              |
-| `skills-agentes`     | Skills y workflows de agentes | Workflow de agentes | OpenCode, CommandCode, Skills, MCP                        | https://github.com/Ariel-GonzAguer/skills-and-agents |
-| `ai-code-reviewer`   | AI Code Reviewer              | Producto con IA     | Infron, Waku, Netlify Functions, TypeScript                | https://arielgonzaguer.gatorojolab.com/review        |
-| `patchwork`          | Patchwork - WebMCP            | Producto con IA     | WebMCP, OpenAI, Google, Michi-Router                      | https://patchwork-webmcp-challenge.netlify.app/      |
+| ID                   | Nombre                        | Tipo                | Tecnologías                                 | Enlace                                               |
+| -------------------- | ----------------------------- | ------------------- | ------------------------------------------- | ---------------------------------------------------- |
+| `monthly-cat-friend` | Monthly Cat Friend            | Producto con IA     | OpenAI SDK, Waku, Firebase, PWA             | (privado)                                            |
+| `mandarino`          | Mandarino                     | Chatbot LLM         | OpenAI API, Netlify Functions, React        | https://gatorojolab.com                              |
+| `skills-agentes`     | Skills y workflows de agentes | Workflow de agentes | OpenCode, CommandCode, Skills, MCP          | https://github.com/Ariel-GonzAguer/skills-and-agents |
+| `ai-code-reviewer`   | AI Code Reviewer              | Producto con IA     | Infron, Waku, Netlify Functions, TypeScript | https://arielgonzaguer.gatorojolab.com/review        |
+| `patchwork`          | Patchwork - WebMCP            | Producto con IA     | WebMCP, OpenAI, Google, Michi-Router        | https://patchwork-webmcp-challenge.netlify.app/      |
 
 #### `openSource` (4 repositorios públicos verificables)
 

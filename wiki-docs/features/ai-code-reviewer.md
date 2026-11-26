@@ -195,15 +195,15 @@ interface Finding {
 
 ## Dependencias externas
 
-| Librería         | Versión        | Propósito                                                         |
-| ---------------- | -------------- | ----------------------------------------------------------------- |
+| Librería         | Versión        | Propósito                                                                                       |
+| ---------------- | -------------- | ----------------------------------------------------------------------------------------------- |
 | `openai`         | `^7.7.0`       | SDK de OpenAI usado como cliente compatible con el gateway Infron (Chat Completions, streaming) |
-| `@netlify/blobs` | `^11.0.1`      | Almacenamiento para rate limit diario (rate-limit.ts)             |
-| `shiki`          | `^4.4.3`       | Syntax highlighting del fix en la UI (CodeBlock)                  |
-| `dompurify`      | `^3.4.14`      | Sanitización del HTML de shiki antes de `dangerouslySetInnerHTML` |
-| `react`          | `19.2.8`       | Framework UI                                                      |
-| `react-dom`      | `19.2.8`       | Renderizador DOM                                                  |
-| `waku`           | `1.0.0-beta.9` | Framework RSC + SSR                                               |
+| `@netlify/blobs` | `^11.0.1`      | Almacenamiento para rate limit diario (rate-limit.ts)                                           |
+| `shiki`          | `^4.4.3`       | Syntax highlighting del fix en la UI (CodeBlock)                                                |
+| `dompurify`      | `^3.4.14`      | Sanitización del HTML de shiki antes de `dangerouslySetInnerHTML`                               |
+| `react`          | `19.2.8`       | Framework UI                                                                                    |
+| `react-dom`      | `19.2.8`       | Renderizador DOM                                                                                |
+| `waku`           | `1.0.0-beta.9` | Framework RSC + SSR                                                                             |
 
 ## Limitaciones y consideraciones
 

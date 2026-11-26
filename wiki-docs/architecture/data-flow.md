@@ -6,7 +6,7 @@
 | ----------------------- | ----------------------------- | ---------------------------- | ------------------------------- |
 | Página de inicio        | `src/data/proyectos.ts`       | HTML estático (SSG)          | Waku build (`render: 'static'`) |
 | AI Code Reviewer        | `ReviewForm` (cliente)        | `POST /api/review` (Netlify) | fetch + SSE (ReadableStream)    |
-| Stream del modelo       | Infron Chat Completions      | Cliente (`useReviewStream`)  | SSE: `delta` → `usage` → `done` |
+| Stream del modelo       | Infron Chat Completions       | Cliente (`useReviewStream`)  | SSE: `delta` → `usage` → `done` |
 | Métricas de costo/clima | `usage` (evento SSE)          | `ReviewOutput` (UI)          | `review-cost.ts` + `co2.ts`     |
 | Cooldown de seguridad   | Server (`injection_detected`) | `localStorage` (cliente)     | `review:injectionCooldownUntil` |
 

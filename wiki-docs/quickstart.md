@@ -10,7 +10,7 @@
 | **Tailwind CSS** | `4.3.3` (v4)                                                | Estilizado utility-first                                    |
 | **Infron**       | `openai@^7.7.0`, modelo `deepseek/deepseek-v4.1-flash-1017` | Gateway Infron (Chat Completions) para AI Code Reviewer     |
 | **Netlify**      | —                                                           | Despliegue + Functions + Blobs + Edge Functions (CSP nonce) |
-| **Vitest**       | `4.1.11`                                                    | Suite de tests (219 tests, 30 archivos)                   |
+| **Vitest**       | `4.1.11`                                                    | Suite de tests (219 tests, 30 archivos)                     |
 
 ## Mapa rápido de documentos
 

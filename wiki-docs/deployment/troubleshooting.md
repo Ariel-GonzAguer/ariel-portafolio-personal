@@ -15,7 +15,7 @@
 | 9   | Error 403 Origin not allowed           | `validate-origin.ts`                     |
 | 10  | Tests fallan tras cambiar dependencias | `package.json`, `pnpm-lock.yaml`         |
 | 11  | Métricas de CO₂/costo no aparecen      | `useReviewStream.ts`, `ReviewOutput.tsx` |
-| 12  | El JSON del review viene sin `summary` | `system-prompt.ts`, `reviewRoute.ts`      |
+| 12  | El JSON del review viene sin `summary` | `system-prompt.ts`, `reviewRoute.ts`     |
 
 ## 1. 502 Bad Gateway en `/api/review`
 

@@ -36,8 +36,8 @@ export const proyectos: Proyecto[] = [
     nombre: 'Gluten Corp',
     descripcion:
       'Ecommerce con tienda, carrito y flujo de tickets para validar una experiencia de compra de punta a punta.',
-    tecnologias: ['React', 'Zustand', 'Sonner', 'Firebase'],
-    enlace: 'https://gluten-corp.netlify.app/',
+    tecnologias: ['React', 'Zustand', 'Sonner', 'Pocketbase'],
+    enlace: 'https://glutencorp.gatorojolab.com/',
     rol: 'Frontend/Product Engineer',
     impacto:
       'Arquitectura de estado compleja con flujo de compra completo e integración bidireccional con panel administrativo propio.',

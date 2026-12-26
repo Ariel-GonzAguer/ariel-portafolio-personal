@@ -53,24 +53,29 @@ export interface RepoOpenSource {
 
 ### Datos existentes
 
-#### `proyectos` (4 productos reales)
+#### `proyectos` (7 productos reales)
 
-| ID            | Nombre           | Tecnologías                       | Enfoque                           | Impacto                                                                                                                   |
-| ------------- | ---------------- | --------------------------------- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| `superkeg`    | SUPER KEG        | React, Zustand, Waku, Firebase    | SaaS, Estado global, UX operativa | Producto SaaS real en uso diario: dominio operativo complejo, inventario en tiempo real y flujos de estado avanzados.     |
-| `gluten-corp` | Gluten Corp      | React, Zustand, Sonner, Firebase  | Flujo de compra, Estado global    | Arquitectura de estado compleja con flujo de compra completo e integración bidireccional con panel administrativo propio. |
-| `shuttle506`  | Shuttle 506 Jaco | Astro, React, EmailJS             | SEO, Conversión, Performance      | Alta performance y flujo de conversión directo que genera contactos reales para el negocio.                               |
-| `pasaporte`   | Pasaporte.app    | Waku, TailwindCSS, QRCode, Motion | QR, Mobile-first, Eventos         | Producto físico-digital: integración QR y UX mobile-first pensada para miles de asistentes por evento.                    |
+| ID                   | Nombre             | Tecnologías                        | Enfoque                           | Impacto                                                                                                                   |
+| -------------------- | ------------------ | ---------------------------------- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| `superkeg`           | SUPER KEG          | React, Zustand, Waku, Firebase     | SaaS, Estado global, UX operativa | Producto SaaS real en uso diario: dominio operativo complejo, inventario en tiempo real y flujos de estado avanzados.     |
+| `gluten-corp`        | Gluten Corp        | React, Zustand, Sonner, Pocketbase | Flujo de compra, Estado global    | Arquitectura de estado compleja con flujo de compra completo e integración bidireccional con panel administrativo propio. |
+| `shuttle506`         | Shuttle 506        | Astro, React, EmailJS              | SEO, Conversión, Performance      | Alta performance y flujo de conversión directo que genera contactos reales para el negocio.                               |
+| `pasaporte`          | Pasaporte.app      | Waku, TailwindCSS, QRCode, Motion  | QR, Mobile-first, Eventos         | Producto físico-digital: integración QR y UX mobile-first pensada para miles de asistentes por evento.                    |
+| `michicards`         | MichiCards         | Waku, React, Firebase, QR + WebRTC | PWA, P2P, Juego                   | Juego coleccionable en producción: transferencias P2P con QR y WebRTC DataChannel, límites diarios en Netlify Blobs y PWA.|
+| `estado-de-la-birra` | Estado de la Birra | Waku, React, PocketBase, Tailwind  | Encuesta, PocketBase, Seguridad   | Producto para un gremio real: backend PocketBase en VPS propia con hooks de validación, consentimientos y control antiabuso.|
+| `boucardi`           | Boucardi           | Waku, React, Firebase, Zustand     | SaaS, Multi-tenant, Realtime      | Producto SaaS en producción: datos en tiempo real con Firestore, roles por equipo, CLI de administración y backups automáticos.|
 
-#### `proyectosIA` (5 experiencias con IA)
+#### `proyectosIA` (7 experiencias con IA)
 
-| ID                   | Nombre                        | Tipo                | Tecnologías                                 | Enlace                                               |
-| -------------------- | ----------------------------- | ------------------- | ------------------------------------------- | ---------------------------------------------------- |
-| `monthly-cat-friend` | Monthly Cat Friend            | Producto con IA     | OpenAI SDK, Waku, Firebase, PWA             | (privado)                                            |
-| `mandarino`          | Mandarino                     | Chatbot LLM         | OpenAI API, Netlify Functions, React        | https://gatorojolab.com                              |
-| `skills-agentes`     | Skills y workflows de agentes | Workflow de agentes | OpenCode, CommandCode, Skills, MCP          | https://github.com/Ariel-GonzAguer/skills-and-agents |
-| `ai-code-reviewer`   | AI Code Reviewer              | Producto con IA     | Infron, Waku, Netlify Functions, TypeScript | https://arielgonzaguer.gatorojolab.com/review        |
-| `patchwork`          | Patchwork - WebMCP            | Producto con IA     | WebMCP, OpenAI, Google, Michi-Router        | https://patchwork-webmcp-challenge.netlify.app/      |
+| ID                   | Nombre                        | Tipo                | Tecnologías                                 | Enlace                                                   |
+| -------------------- | ----------------------------- | ------------------- | ------------------------------------------- | -------------------------------------------------------- |
+| `monthly-cat-friend` | Monthly Cat Friend            | Producto con IA     | OpenAI SDK, Waku, Firebase, PWA             | (privado)                                                |
+| `mandarino`          | Mandarino                     | Chatbot LLM         | OpenAI API, Netlify Functions, React        | https://gatorojolab.com                                  |
+| `skills-agentes`     | Skills y workflows de agentes | Workflow de agentes | OpenCode, CommandCode, Skills, MCP          | https://github.com/Ariel-GonzAguer/skills-and-agents     |
+| `ai-code-reviewer`   | AI Code Reviewer              | Producto con IA     | Infron, Waku, Netlify Functions, TypeScript | https://arielgonzaguer.gatorojolab.com/review            |
+| `patchwork`          | Patchwork - WebMCP            | Producto con IA     | WebMCP, OpenAI, Google, Michi-Router        | https://patchwork-webmcp-challenge.netlify.app/          |
+| `crossdocq`          | CrossDocQ                     | Producto con IA     | SubQ Savant, Waku, Hono, TypeScript         | https://github.com/Ariel-GonzAguer/CrossDocQ             |
+| `gobernanza-agentes` | Gobernanza de agentes IA      | Workflow de agentes | TypeScript, Zod, Vitest, MCP               | https://github.com/Ariel-GonzAguer/gobernanza-agentes-ai |
 
 #### `openSource` (4 repositorios públicos verificables)
 
@@ -78,7 +83,7 @@ export interface RepoOpenSource {
 | ------------------------ | ---------------------- | ---------------------- | ---------------------------------------- | ---------------------------------------------------- |
 | `michi-router`           | michi-router           | Librería npm           | TypeScript, React, npm, Vitest           | Ver repo                                             |
 | `comida-emergencia`      | ComidaEmergencia       | Aplicación open source | React, Zustand, Firebase, OpenAI, Vitest | MIT + Commons Clause                                 |
-| `comparacion-de-modelos` | Comparación de modelos | Laboratorio de IA      | LLMs, OpenCode, MCP, Waku                | Ver repo                                             |
+| `miau-local-year`        | miau-local-year        | Aplicación open source | TypeScript, Node, CLI, HTML              | MIT                                                  |
 | `skills-and-agents`      | Skills & Agents        | Skills y agentes       | OpenCode, LLMs, Skills, Agentes, MCP     | https://github.com/Ariel-GonzAguer/skills-and-agents |
 
 ### Flujo de datos en la aplicación

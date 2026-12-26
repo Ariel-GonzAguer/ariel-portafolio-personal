@@ -24,9 +24,9 @@ Para ver el sitio de mi estudio de Desarrollo web visite → [gatorojolab.com](h
 | Sección                  | Contenido                                                                                              |
 | ------------------------ | ------------------------------------------------------------------------------------------------------ |
 | Hero                     | Nombre, posicionamiento y stack rápido                                                                 |
-| Proyectos                | 4 productos reales (SaaS, ecommerce, SEO local, QR para eventos)                                       |
-| IA                       | Chatbot con OpenAI, producto con predicciones por LLM, workflows de agentes y **AI Code Reviewer**     |
-| Open Source              | Repos públicos verificables: michi-router, ComidaEmergencia, comparación de modelos, skills-and-agents |
+| Proyectos                | 7 productos reales (SaaS, ecommerce, SEO local, QR para eventos, encuesta, juego coleccionable)        |
+| IA                       | Chatbot con OpenAI, predicciones por LLM, workflows de agentes, CrossDocQ y **AI Code Reviewer**        |
+| Open Source              | Repos públicos verificables: michi-router, ComidaEmergencia, miau-local-year, skills-and-agents         |
 | Sobre mí                 | Bio, fortalezas y stack diario                                                                         |
 | Certificaciones y cursos | Certificados de IA, seguridad, UX y sostenibilidad con PDF verificable                                 |
 

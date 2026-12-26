@@ -47,11 +47,11 @@ export const proyectos: Proyecto[] = [
   },
   {
     id: 'shuttle506',
-    nombre: 'Shuttle 506 Jaco',
+    nombre: 'Shuttle 506',
     descripcion:
       'Sitio web para un negocio de transporte turístico privado en Costa Rica, con SEO local e internacional.',
     tecnologias: ['Astro', 'React', 'EmailJS'],
-    enlace: 'https://shuttle506jaco.com/',
+    enlace: 'https://shuttle506.com/',
     rol: 'Frontend/Product Engineer',
     impacto:
       'Alta performance y flujo de conversión directo que genera contactos reales para el negocio.',
@@ -63,7 +63,7 @@ export const proyectos: Proyecto[] = [
     id: 'pasaporte',
     nombre: 'Pasaporte.app',
     descripcion:
-      'Pasaporte digital para eventos y ferias, con experiencia QR orientada al uso en sitio.',
+      'Plataforma de pasaportes digitales para eventos y ferias: cada evento corre en su subdominio, con experiencia QR orientada al uso en sitio.',
     tecnologias: ['Waku', 'TailwindCSS', 'QRCode', 'Motion'],
     enlace: 'https://pasaporte.app/',
     rol: 'Product Engineer',
@@ -71,6 +71,48 @@ export const proyectos: Proyecto[] = [
       'Producto físico-digital: integración QR y UX mobile-first pensada para miles de asistentes por evento.',
     enfoque: ['QR', 'Mobile-first', 'Eventos'],
     img: '/imagenes/proyectos/pasaporteapp.webp',
+    lang: 'es',
+  },
+  {
+    id: 'michicards',
+    nombre: 'MichiCards',
+    descripcion:
+      'PWA para crear, coleccionar y transferir cartas de gatos con rarezas, gacha diario y transferencia P2P por QR.',
+    tecnologias: ['Waku', 'React', 'Firebase', 'QR + WebRTC'],
+    enlace: 'https://michicards.netlify.app/',
+    rol: 'Product Engineer',
+    impacto:
+      'Juego coleccionable en producción: transferencias P2P con QR y WebRTC DataChannel, límites diarios en Netlify Blobs y PWA instalable.',
+    enfoque: ['PWA', 'P2P', 'Juego'],
+    img: '/imagenes/proyectos/michicards.png',
+    lang: 'es',
+  },
+  {
+    id: 'estado-de-la-birra',
+    nombre: 'Estado de la Birra',
+    descripcion:
+      'Encuesta anual de ACEF para 2026: cuestionario de 39 preguntas con cuentas verificadas, gate 18+ y anonimato.',
+    tecnologias: ['Waku', 'React', 'PocketBase', 'Tailwind'],
+    enlace: 'https://estadodelabirra.com/',
+    rol: 'Product Engineer',
+    impacto:
+      'Producto para un gremio real: backend PocketBase en VPS propia con hooks de validación, consentimientos y control antiabuso.',
+    enfoque: ['Encuesta', 'PocketBase', 'Seguridad'],
+    img: '/imagenes/proyectos/estado-de-la-birra.png',
+    lang: 'es',
+  },
+  {
+    id: 'boucardi',
+    nombre: 'Boucardi',
+    descripcion:
+      'SaaS multi-tenant para gestionar alquileres con QR: equipos, entregas, devoluciones y clientes por empresa.',
+    tecnologias: ['Waku', 'React', 'Firebase', 'Zustand'],
+    enlace: 'https://boucardi.gatorojolab.com/',
+    rol: 'Product Engineer',
+    impacto:
+      'Producto SaaS en producción: datos en tiempo real con Firestore, roles por equipo, CLI de administración y backups automáticos.',
+    enfoque: ['SaaS', 'Multi-tenant', 'Realtime'],
+    img: '/imagenes/proyectos/boucardi.png',
     lang: 'es',
   },
 ];
@@ -131,6 +173,24 @@ export const proyectosIA: ProyectoIA[] = [
     tecnologias: ['WebMCP', 'OpenAI', 'Google', 'Michi-Router'],
     enlace: 'https://patchwork-webmcp-challenge.netlify.app/',
   },
+  {
+    id: 'crossdocq',
+    nombre: 'CrossDocQ',
+    tipo: 'Producto con IA',
+    descripcion:
+      'Auditoría de consistencia de documentos largos con LLM: detecta contradicciones, referencias cruzadas rotas y citas verificadas línea por línea.',
+    tecnologias: ['SubQ Savant', 'Waku', 'Hono', 'TypeScript'],
+    enlace: 'https://github.com/Ariel-GonzAguer/CrossDocQ',
+  },
+  {
+    id: 'gobernanza-agentes',
+    nombre: 'Gobernanza de agentes IA',
+    tipo: 'Workflow de agentes',
+    descripcion:
+      'Laboratorio educativo en TypeScript sobre gobernanza de agentes: identidad, policy engine, guardrails, auditoría y límites con intervención humana.',
+    tecnologias: ['TypeScript', 'Zod', 'Vitest', 'MCP'],
+    enlace: 'https://github.com/Ariel-GonzAguer/gobernanza-agentes-ai',
+  },
 ];
 
 export interface RepoOpenSource {
@@ -168,13 +228,14 @@ export const openSource: RepoOpenSource[] = [
     licencia: 'MIT + Commons Clause',
   },
   {
-    id: 'comparacion-de-modelos',
-    nombre: 'Comparación de modelos',
-    tipo: 'Laboratorio de IA',
+    id: 'miau-local-year',
+    nombre: 'miau-local-year',
+    tipo: 'Aplicación open source',
     descripcion:
-      'Evaluación sistemática de modelos de lenguaje generando código real: misma feature, mismo prompt, criterios objetivos de puntuación y resultados documentados y comparables.',
-    tecnologias: ['LLMs', 'OpenCode', 'MCP', 'Waku'],
-    enlace: 'https://github.com/Ariel-GonzAguer/comparacion-de-modelos',
+      'CLI en Node y TypeScript que resume tu trabajo Git del año en un HTML autocontenido: commits, líneas, rachas y lenguajes, sin red ni dependencias de runtime.',
+    tecnologias: ['TypeScript', 'Node', 'CLI', 'HTML'],
+    enlace: 'https://github.com/Ariel-GonzAguer/miau-local-year',
+    licencia: 'MIT',
   },
   {
     id: 'skills-and-agents',

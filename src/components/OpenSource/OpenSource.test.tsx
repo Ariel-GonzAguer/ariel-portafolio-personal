@@ -20,7 +20,7 @@ describe('OpenSource', () => {
     render(<OpenSource />);
     expect(screen.getByRole('heading', { name: /michi-router/i })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /comidaemergencia/i })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: /comparación de modelos/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /miau-local-year/i })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /skills & agents/i })).toBeInTheDocument();
   });
 

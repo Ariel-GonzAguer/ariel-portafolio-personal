@@ -41,7 +41,7 @@ function IACard({ proyecto }: { proyecto: ProyectoIA }) {
               aria-label={`Abrir ${proyecto.nombre} en nueva pestaña`}
               className={`inline-block bg-red-400 px-4 py-3 text-sm font-bold text-black transition hover:bg-white ${focusClassName('red')} cursor-pointer!`}
             >
-              {proyecto.id === 'skills-agentes' ? 'Ver Repo' : 'Ver demo'}
+              {proyecto.enlace.includes('github.com') ? 'Ver Repo' : 'Ver demo'}
               <span className="sr-only cursor-default"> de {proyecto.nombre}</span>
             </a>
           )}

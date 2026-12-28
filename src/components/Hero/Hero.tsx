@@ -1,6 +1,6 @@
 import { focusClassName } from '../../utils/a11y/a11y';
 
-const stackRapido = ['React', 'TypeScript', 'OpenCode', 'Waku', 'Firebase', 'CommandCode'];
+const stackRapido = ['React', 'TypeScript', 'IA', 'Waku', 'Firebase', 'CommandCode', 'Pocketbase'];
 
 /**
  * Sección de apertura: nombre, rol y llamados a la acción.

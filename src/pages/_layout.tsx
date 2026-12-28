@@ -53,7 +53,7 @@ export default async function Layout({ children }: { children: ReactNode }) {
             href="https://gatorojolab.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="underline hover:text-red-400"
+            className="underline text-red-400 hover:font-bold transition duration-300 inline-block"
           >
             Gato Rojo Lab (mi estudio)
           </a>

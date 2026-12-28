@@ -60,31 +60,17 @@ export const proyectos: Proyecto[] = [
     lang: 'en',
   },
   {
-    id: 'pasaporte',
-    nombre: 'Pasaporte.app',
+    id: 'pasaporte-cervecero-cr',
+    nombre: 'Pasaporte Cervecero CR',
     descripcion:
-      'Plataforma de pasaportes digitales para eventos y ferias: cada evento corre en su subdominio, con experiencia QR orientada al uso en sitio.',
+      'Aplicación web para registrar visitas a cervecerías artesanales, eventos y festivales. Mobile-first, para cientos de asistentes por evento.',
     tecnologias: ['Waku', 'TailwindCSS', 'QRCode', 'Motion'],
-    enlace: 'https://pasaporte.app/',
+    enlace: 'https://birra.pasaporte.app/',
     rol: 'Product Engineer',
     impacto:
       'Producto físico-digital: integración QR y UX mobile-first pensada para miles de asistentes por evento.',
     enfoque: ['QR', 'Mobile-first', 'Eventos'],
     img: '/imagenes/proyectos/pasaporteapp.webp',
-    lang: 'es',
-  },
-  {
-    id: 'michicards',
-    nombre: 'MichiCards',
-    descripcion:
-      'PWA para crear, coleccionar y transferir cartas de gatos con rarezas, gacha diario y transferencia P2P por QR.',
-    tecnologias: ['Waku', 'React', 'Firebase', 'QR + WebRTC'],
-    enlace: 'https://michicards.netlify.app/',
-    rol: 'Product Engineer',
-    impacto:
-      'Juego coleccionable en producción: transferencias P2P con QR y WebRTC DataChannel, límites diarios en Netlify Blobs y PWA instalable.',
-    enfoque: ['PWA', 'P2P', 'Juego'],
-    img: '/imagenes/proyectos/michicards.png',
     lang: 'es',
   },
   {
@@ -130,14 +116,6 @@ export interface ProyectoIA {
  */
 export const proyectosIA: ProyectoIA[] = [
   {
-    id: 'monthly-cat-friend',
-    nombre: 'Monthly Cat Friend',
-    tipo: 'Producto con IA',
-    descripcion:
-      'PWA privada para registrar el ciclo menstrual con predicciones generadas por IA: próximos días, siguiente periodo y patrones personalizados a partir del historial registrado.',
-    tecnologias: ['OpenAI SDK', 'Waku', 'Firebase', 'PWA'],
-  },
-  {
     id: 'mandarino',
     nombre: 'Mandarino',
     tipo: 'Chatbot LLM',
@@ -145,15 +123,6 @@ export const proyectosIA: ProyectoIA[] = [
       'Asistente virtual con streaming de respuestas integrado en gatorojolab.com: responde preguntas sobre servicios y proyectos usando la API de OpenAI con historial conversacional.',
     tecnologias: ['OpenAI API', 'Netlify Functions', 'React'],
     enlace: 'https://gatorojolab.com',
-  },
-  {
-    id: 'skills-agentes',
-    nombre: 'Skills y workflows de agentes',
-    tipo: 'Workflow de agentes',
-    descripcion:
-      'Creación de skills propias para agentes de código (OpenCode, CommandCode), configuración de entornos multi-agente y desarrollo asistido por LLMs en proyectos reales de producción.',
-    tecnologias: ['OpenCode', 'CommandCode', 'Skills', 'MCP'],
-    enlace: 'https://github.com/Ariel-GonzAguer/skills-and-agents',
   },
   {
     id: 'ai-code-reviewer',
@@ -181,15 +150,6 @@ export const proyectosIA: ProyectoIA[] = [
       'Auditoría de consistencia de documentos largos con LLM: detecta contradicciones, referencias cruzadas rotas y citas verificadas línea por línea.',
     tecnologias: ['SubQ Savant', 'Waku', 'Hono', 'TypeScript'],
     enlace: 'https://github.com/Ariel-GonzAguer/CrossDocQ',
-  },
-  {
-    id: 'gobernanza-agentes',
-    nombre: 'Gobernanza de agentes IA',
-    tipo: 'Workflow de agentes',
-    descripcion:
-      'Laboratorio educativo en TypeScript sobre gobernanza de agentes: identidad, policy engine, guardrails, auditoría y límites con intervención humana.',
-    tecnologias: ['TypeScript', 'Zod', 'Vitest', 'MCP'],
-    enlace: 'https://github.com/Ariel-GonzAguer/gobernanza-agentes-ai',
   },
 ];
 

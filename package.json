@@ -11,12 +11,12 @@
     "lint": "eslint . --ext .ts,.tsx --fix",
     "format:fix": "prettier --write .",
     "test": "vitest --run",
-    "deploy:netlify": "pnpm audit && pnpm test && pnpm format:fix && pnpm lint && bash scripts/deploy-netlify.sh"
+    "deploy:full": "pnpm audit && pnpm test && pnpm format:fix && pnpm lint && bash scripts/deploy-netlify.sh"
   },
   "dependencies": {
     "@netlify/blobs": "11.0.3",
     "dompurify": "3.4.15",
-    "hono": "^4.13.18",
+    "hono": "^4.13.28",
     "openai": "7.15.0",
     "react": "19.3.0",
     "react-dom": "19.3.0",

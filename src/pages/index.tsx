@@ -2,6 +2,7 @@ import Hero from '../components/Hero/Hero';
 import Proyectos from '../components/Proyectos/Proyectos';
 import IA from '../components/IA/IA';
 import OpenSource from '../components/OpenSource/OpenSource';
+import Games from '../components/Games/Games';
 import SobreMi from '../components/SobreMi/SobreMi';
 import Certificados from '../components/Certificados/Certificados';
 import Contacto from '../components/Contacto/Contacto';
@@ -27,6 +28,7 @@ export default function HomePage() {
         <Proyectos />
         <IA />
         <OpenSource />
+        <Games />
         <SobreMi />
         <Certificados />
         <Contacto />

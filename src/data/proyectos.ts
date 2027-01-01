@@ -78,12 +78,12 @@ export const proyectos: Proyecto[] = [
     nombre: 'Estado de la Birra',
     descripcion:
       'Encuesta anual de ACEF para 2026: cuestionario de 39 preguntas con cuentas verificadas, gate 18+ y anonimato.',
-    tecnologias: ['Waku', 'React', 'PocketBase', 'Tailwind'],
+    tecnologias: ['Waku', 'React', 'Pocketbase', 'Tailwind'],
     enlace: 'https://estadodelabirra.com/',
     rol: 'Product Engineer',
     impacto:
-      'Producto para un gremio real: backend PocketBase en VPS propia con hooks de validación, consentimientos y control antiabuso.',
-    enfoque: ['Encuesta', 'PocketBase', 'Seguridad'],
+      'Producto para un gremio real: backend Pocketbase en VPS propia con hooks de validación, consentimientos y control antiabuso.',
+    enfoque: ['Encuesta', 'Pocketbase', 'Seguridad'],
     img: '/imagenes/proyectos/estado-de-la-birra.png',
     lang: 'es',
   },
@@ -150,6 +150,41 @@ export const proyectosIA: ProyectoIA[] = [
       'Auditoría de consistencia de documentos largos con LLM: detecta contradicciones, referencias cruzadas rotas y citas verificadas línea por línea.',
     tecnologias: ['SubQ Savant', 'Waku', 'Hono', 'TypeScript'],
     enlace: 'https://github.com/Ariel-GonzAguer/CrossDocQ',
+  },
+];
+
+export interface ProyectoGame {
+  id: string;
+  nombre: string;
+  descripcion: string;
+  tecnologias: string[];
+  enlace?: string;
+}
+
+export const proyectosGame: ProyectoGame[] = [
+  {
+    id: 'michicoins',
+    nombre: 'MichiCoins',
+    descripcion:
+      'Aplicación web donde podés adoptar gatitos cada semana. Dales de comer y juega con ellos todos los días, no los olvides ¡o se irán a una casa de cuido en Michigan!',
+    tecnologias: ['Waku', 'Pocketbase', 'VPS'],
+    enlace: 'https://michicoins.gatorojolab.com/',
+  },
+  {
+    id: 'adn-roseus',
+    nombre: 'ADN Roseus',
+    descripcion:
+      'Juego shooter en el océano que se calienta. `Algo despierta. Exterminarlo en el fondo es la única barrera.`',
+    tecnologias: ['React', 'Pocketbase', 'Phaser'],
+    enlace: 'https://adnroseus.gatorojolab.com/',
+  },
+  {
+    id: 'beercarrace',
+    nombre: 'Beer Car Race',
+    descripcion:
+      'Juego de carreras de autos, multijugador, con realtime podio mundial. ¡Si tomas, no manejes!',
+    tecnologias: ['Waku', 'Pocketbase', 'Phaser'],
+    enlace: 'https://beercarrace.gatorojolab.com/',
   },
 ];
 

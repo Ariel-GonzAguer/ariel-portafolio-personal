@@ -40,11 +40,12 @@ describe('proyectos (destacados)', () => {
 });
 
 describe('proyectosIA', () => {
-  it('incluye Monthly Cat Friend, Mandarino y skills/agentes', () => {
+  it('incluye Mandarino, ai-code-reviewer, patchwork, crossdocq', () => {
     const ids = proyectosIA.map((proyecto) => proyecto.id);
-    expect(ids).toContain('monthly-cat-friend');
     expect(ids).toContain('mandarino');
-    expect(ids).toContain('skills-agentes');
+    expect(ids).toContain('ai-code-reviewer');
+    expect(ids).toContain('patchwork');
+    expect(ids).toContain('crossdocq');
   });
 
   it('cada entrada tiene tipo y tecnologías válidas', () => {
